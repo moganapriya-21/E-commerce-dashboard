@@ -53,9 +53,9 @@ Total Sales, Total Profit, Profit Margin, Total Orders, Total Customers, Average
 ## Screenshots
 ![Overview](<img width="1327" height="742" alt="page 1 _ Overview" src="https://github.com/user-attachments/assets/9f465657-d075-4838-b821-28767f1c9463" />)
 ![Sales Analysis](<img width="1322" height="740" alt="page 2_Sales" src="https://github.com/user-attachments/assets/e7abf574-2312-4ca3-b0bf-0001d0f2619e" />
-)
+
 ![Profit Analysis](<img width="1328" height="732" alt="page 3_Profit" src="https://github.com/user-attachments/assets/ed45df56-1193-4370-8030-a85f8793ecfe" />
-)
+
 ![Filtered by year](<img width="1313" height="740" alt="Interactive_demo" src="https://github.com/user-attachments/assets/79deb486-69fe-4886-8f4c-883da0a0266a" />)
 
 ## Interview Questions
